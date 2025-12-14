@@ -1,0 +1,70 @@
+Running benchmarks...
+Corpus: data
+Target: the
+--------------------------------
+Corpus: data
+Target Word: the
+Threads: 1
+Mode: seq
+Running sequential count...
+Total occurrences of 'the': 502
+Elapsed time: 0.00166767s
+--------------------------------
+Corpus: data
+Target Word: the
+Threads: 1
+Mode: file
+Running file-level parallel count with 1 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.00202125s
+Corpus: data
+Target Word: the
+Threads: 2
+Mode: file
+Running file-level parallel count with 2 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.00135238s
+Corpus: data
+Target Word: the
+Threads: 4
+Mode: file
+Running file-level parallel count with 4 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.00146067s
+Corpus: data
+Target Word: the
+Threads: 8
+Mode: file
+Running file-level parallel count with 8 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.00185854s
+--------------------------------
+Corpus: data
+Target Word: the
+Threads: 1
+Mode: intra
+Running intra-file parallel count with 1 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.000767375s
+Corpus: data
+Target Word: the
+Threads: 2
+Mode: intra
+Running intra-file parallel count with 2 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.000662208s
+Corpus: data
+Target Word: the
+Threads: 4
+Mode: intra
+Running intra-file parallel count with 4 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.000474709s
+Corpus: data
+Target Word: the
+Threads: 8
+Mode: intra
+Running intra-file parallel count with 8 threads...
+Total occurrences of 'the': 502
+Elapsed time: 0.000693083s
+--------------------------------
